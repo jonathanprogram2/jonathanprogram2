@@ -1,4 +1,4 @@
-<img width="1200" height="180" alt="Golden-Glitter-Banner" src="https://github.com/user-attachments/assets/10790453-0228-4c89-b4a9-62f46fb80993" />
+<img width="1500" height="146" alt="Automation-Architecture-Banner" src="https://github.com/user-attachments/assets/994a5109-0ea5-413e-9061-2d73689e099f" />
 
 
 <img width="1200" height="365" alt="jonathan-automation-refined" src="https://github.com/user-attachments/assets/21453e3d-a779-4722-b984-1774d89a96fc" />
@@ -15,13 +15,11 @@
 
 </div>
 
-## About me
-
 ## About Me
 
 I design and engineer **AI automation systems, agentic architectures, and intelligent workflow orchestration**, connecting LLMs, enterprise APIs, data infrastructure, and application services through modular, scalable architectures.
 
-My technical focus encompasses n8n, Python, LangGraph, MCP, FastAPI, PostgreSQL, and containerized infrastructure. I design and develop end-to-end automation systems, with particular emphasis on multi-agent coordination, tool calling, event-driven workflows, deterministic validation, human-in-the-loop governance, and automated error recovery.
+My technical focus encompasses **n8n, Python, LangGraph, MCP, FastAPI, PostgreSQL, and containerized infrastructure.** I design and develop end-to-end automation systems, with particular emphasis on multi-agent coordination, tool calling, event-driven workflows, deterministic validation, human-in-the-loop governance, and automated error recovery.
 
 My experience in LLM engineering, coding-agent evaluation, benchmark development, and software engineering informs an evidence-driven approach to system design. I prioritize architectural reliability, interoperability, observability, reproducible evaluation, and controlled AI execution.
 
@@ -188,4 +186,5 @@ Completed coursework in cloud technical essentials, AWS solution architecture, d
 
 </details>
 
-<img width="1200" height="180" alt="Golden-Glitter-Banner-Flipped" src="https://github.com/user-attachments/assets/95d0759d-d040-4bd9-842c-92e2a818df87" />
+<img width="1500" height="146" alt="Automation-Architecture-Banner" src="https://github.com/user-attachments/assets/177f5a48-45f5-4b19-bd1c-a370fa12d5ac" />
+

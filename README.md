@@ -18,13 +18,53 @@
 
 ## About me
 
-I build AI-powered automation systems that connect language models, APIs, and business applications to solve practical problems. My focus is designing reliable workflows that combine AI reasoning with deterministic logic, tool integration, human approval, and measurable outcomes.
+I'm an AI engineer focused on **AI automation, agent orchestration, and systems integration**. I build workflows that connect language models, APIs, and business applications, combining AI reasoning with deterministic validation, human approval, and measurable outcomes.
 
-I work with **n8n, AI agents, MCP, Python, and system integration**, with a particular interest in orchestration and the architecture of dependable AI solutions.
+My professional background includes contract work in **LLM evaluation, software-engineering agent evaluation, coding benchmark development, and prompt engineering**. That experience informs how I design reliable automation systems: I test edge cases, validate generated code, evaluate tool use, and build safeguards around consequential actions.
 
-- **Education:** B.S. in Computer Science (AI concentration), Full Sail University — Valedictorian; graduate studies in Computer Science, Rochester Institute of Technology.
 - **Career focus:** AI automation engineering and solutions engineering, with a long-term direction in AI solutions architecture.
+- **Education:** B.S. in Computer Science (AI concentration), Full Sail University — Valedictorian; A.S. in Computer Science, Full Sail University; graduate studies at Rochester Institute of Technology.
 - **Location:** Cleveland, Ohio · Open to remote opportunities.
+
+## 💼 Professional experience
+
+### Mercor | AI & Software Engineering Evaluation
+
+**AI Agent Evaluator — Software Engineering** · Contract, remote · Aug 2026–Present
+
+- Evaluate coding agents on real-world repositories using multi-turn interactions, executable test environments, and side-by-side comparisons of correctness, code quality, and instruction following.
+- Reproduce bugs, inspect diffs, run automated tests, and investigate edge cases in APIs, databases, and backend services. Identify tool-use errors, regressions, unsupported success claims, and incomplete implementations.
+
+**AI Model Evaluation & Coding Benchmark Author** · Contract · May 2026–Present
+
+- Author repository-level software engineering benchmarks, including task specifications, reference patches, fail-to-pass and pass-to-pass tests, and reproducible evaluation criteria.
+- Review agent execution trajectories and model-generated responses, documenting evidence-based judgments about implementation quality and reliability.
+
+### Labelbox / Alignerr (via Upwork) | AI Prompt Engineer
+
+*Contract · Jan 2026–Present*
+
+- Design and review structured YAML prompts for generative AI model training and evaluation.
+- Apply quality standards for relevance, reliability, and instruction adherence across task types.
+
+### Scale AI (via Upwork) | AI Training Contractor — Frontend
+
+*Contract · May 2025–Present*
+
+- Create and evaluate frontend-development prompts, technical Q&A, and code tasks used for LLM training.
+- Rank model responses for correctness and technical quality across HTML, CSS, JavaScript, and React.
+
+### JAMX Studios | Founder & Lead Developer
+
+*Independent development studio · 2024–Present*
+
+- Design, develop, and deploy React and Next.js applications, combining software engineering with user-centered interface design.
+
+### Open-source contributions
+
+**QuantIQ (Edge-Explorer)** · React/TypeScript Contributor · Oct 2026
+
+- Four merged pull requests improving responsive layouts, chart controls, indicator panes, and AI Analyst forms.
 
 ## 🚀 Flagship project
 
@@ -50,7 +90,7 @@ An AI-powered engineering workflow platform that coordinates repository analysis
 Human-in-the-loop support automation that classifies inquiries, drafts responses, routes sensitive cases for review, and retains an audit trail without automatically sending replies.
 
 - Authenticated webhooks, validation, escalation, Google Sheets audit logging, Gmail notifications, and error handling.
-- **Validated 3/3 API checks and 6/6 fictional classification/escalation scenarios.**
+- **Validated 3/3 API checks and 6/6 fictional classification/escalation scenarios.** Independent portfolio prototype.
 
 `n8n` · `OpenAI API` · `JavaScript` · `Webhooks`
 
@@ -100,6 +140,16 @@ Local-first model inference, benchmarking, performance monitoring, and automated
 ![Groq API](https://img.shields.io/badge/Groq%20API-F55036?style=for-the-badge)
 ![Agentic RAG](https://img.shields.io/badge/Agentic%20RAG-0D9488?style=for-the-badge)
 
+
+**AI evaluation & quality assurance**
+
+![LLM Evaluation](https://img.shields.io/badge/LLM%20Evaluation-0D9488?style=for-the-badge)
+![Coding Agent Benchmarks](https://img.shields.io/badge/Coding%20Agent%20Benchmarks-6750A4?style=for-the-badge)
+![Regression Testing](https://img.shields.io/badge/Regression%20Testing-146B83?style=for-the-badge)
+![Prompt Engineering](https://img.shields.io/badge/Prompt%20Engineering-343541?style=for-the-badge)
+
+`Fail-to-pass` · `Pass-to-pass` · `Execution traces` · `Model output evaluation` · `Test-driven verification`
+
 **Backend & data**
 
 <p>
@@ -131,6 +181,12 @@ Local-first model inference, benchmarking, performance monitoring, and automated
 - **Reliability:** Validate decisions with rules, tests, and independently measured results.
 - **Governance:** Require human review for consequential actions and retain evidence.
 - **Integration:** Build reusable connections between models, APIs, and business systems.
+
+## 🎓 Professional development
+
+**AWS Cloud Solutions Architect — Professional Specialization** · AWS via Coursera · Nov 2024
+
+Completed coursework in cloud technical essentials, AWS solution architecture, data lakes, and AWS Certified Solutions Architect – Associate exam preparation.
 
 ## 📊 GitHub Activity
 

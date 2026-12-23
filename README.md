@@ -16,7 +16,6 @@
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jonathan.a.mirabal@gmail.com)
 [![Repositories](https://img.shields.io/badge/Repositories-24292F?style=for-the-badge&logo=github&logoColor=white)](https://github.com/jonathanprogram2?tab=repositories)
 
-![Profile Views](https://komarev.com/ghpvc/?username=jonathanprogram2&color=0D9488&style=flat-square&label=Profile+Views)
 
 </div>
 

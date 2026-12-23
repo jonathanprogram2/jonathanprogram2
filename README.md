@@ -18,12 +18,19 @@
 
 ## About me
 
-I'm an AI engineer focused on **AI automation, agent orchestration, and systems integration**. I build workflows that connect language models, APIs, and business applications, combining AI reasoning with deterministic validation, human approval, and measurable outcomes.
+## About Me
 
-My professional evaluation experience informs a verification-first approach to engineering reliable systems.
+I design and engineer **AI automation systems, agentic architectures, and intelligent workflow orchestration**, connecting LLMs, enterprise APIs, data infrastructure, and application services through modular, scalable architectures.
 
-- **Career focus:** AI automation engineering and solutions engineering, with a long-term direction in AI solutions architecture.
-- **Education:** B.S. in Computer Science (AI concentration), Full Sail University — Valedictorian; A.S. in Computer Science, Full Sail University; graduate studies at Rochester Institute of Technology.
+My technical focus encompasses n8n, Python, LangGraph, MCP, FastAPI, PostgreSQL, and containerized infrastructure. I design and develop end-to-end automation systems, with particular emphasis on multi-agent coordination, tool calling, event-driven workflows, deterministic validation, human-in-the-loop governance, and automated error recovery.
+
+My experience in LLM engineering, coding-agent evaluation, benchmark development, and software engineering informs an evidence-driven approach to system design. I prioritize architectural reliability, interoperability, observability, reproducible evaluation, and controlled AI execution.
+
+My engineering approach extends beyond individual AI integrations to the coordination of interconnected services, reusable automation components, and intelligent workflows that support complex business operations.
+
+My broader technical direction is **AI Solutions Architecture**, specializing in enterprise automation, distributed AI systems, and the design of maintainable, scalable, and reliable AI-driven solutions.
+
+- **Education:** B.S. in Computer Science (AI concentration) — Valedictorian; graduate studies in Computer Science at Rochester Institute of Technology.
 - **Location:** Cleveland, Ohio · Open to remote opportunities.
 
 ## 💼 AI Engineering & Applied Experience

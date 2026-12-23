@@ -7,7 +7,6 @@
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=550&size=16&duration=3000&pause=1200&color=40E0C5&center=true&vCenter=true&width=700&height=40&lines=Connect+systems.+Orchestrate+agents.;Design+reliable+AI+workflows.;Build+with+human+oversight." alt="Connect systems. Orchestrate agents. Design reliable AI workflows. Build with human oversight." />
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jonathanmirabal)
-[![Portfolio](https://img.shields.io/badge/JAMX_Studios-111827?style=for-the-badge&logo=vercel&logoColor=white)](https://jamxstudios.vercel.app)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jonathan.a.mirabal@gmail.com)
 [![Repositories](https://img.shields.io/badge/Repositories-24292F?style=for-the-badge&logo=github&logoColor=white)](https://github.com/jonathanprogram2?tab=repositories)
 
@@ -21,7 +20,7 @@ I build AI-powered automation systems that connect language models, APIs, and bu
 
 I work with **n8n, AI agents, MCP, Python, and system integration**, with a particular interest in orchestration and the architecture of dependable AI solutions.
 
-- **Education:** B.S. in Computer Science (AI concentration), Full Sail University — Valedictorian; graduate studies in Human–Computer Interaction, Rochester Institute of Technology.
+- **Education:** B.S. in Computer Science (AI concentration), Full Sail University — Valedictorian; graduate studies in Computer Science, Rochester Institute of Technology.
 - **Career focus:** AI automation engineering and solutions engineering, with a long-term direction in AI solutions architecture.
 - **Location:** Cleveland, Ohio · Open to remote opportunities.
 

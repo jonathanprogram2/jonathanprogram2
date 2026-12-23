@@ -15,7 +15,7 @@ I build AI-powered automation systems that connect language models, APIs, and bu
 
 I work with **n8n, AI agents, MCP, Python, and system integration**, with a particular interest in orchestration and the architecture of dependable AI solutions.
 
-- **Education:** B.S. in Computer Science (AI concentration), Full Sail University — Valedictorian; graduate studies in Computer Science, Rochester Institute of Technology.
+- **Education:** B.S. in Computer Science (AI concentration), Full Sail University — Valedictorian; graduate studies in Human–Computer Interaction, Rochester Institute of Technology.
 - **Career focus:** AI automation engineering and solutions engineering, with a long-term direction in AI solutions architecture.
 - **Location:** Cleveland, Ohio · Open to remote opportunities.
 

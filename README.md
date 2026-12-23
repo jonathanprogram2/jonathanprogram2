@@ -1,6 +1,3 @@
-
-
-
 <img width="1200" height="180" alt="Golden-Glitter-Banner" src="https://github.com/user-attachments/assets/10790453-0228-4c89-b4a9-62f46fb80993" />
 
 
@@ -157,6 +154,4 @@ Local-first model inference, benchmarking, performance monitoring, and automated
 
 </details>
 
-<div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,45:0B3A66,100:0D9488&height=90&section=footer" alt="Gradient wave footer" />
-</div>
+<img width="1200" height="180" alt="Golden-Glitter-Banner-Flipped" src="https://github.com/user-attachments/assets/95d0759d-d040-4bd9-842c-92e2a818df87" />

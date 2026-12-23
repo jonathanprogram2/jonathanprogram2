@@ -20,51 +20,23 @@
 
 I'm an AI engineer focused on **AI automation, agent orchestration, and systems integration**. I build workflows that connect language models, APIs, and business applications, combining AI reasoning with deterministic validation, human approval, and measurable outcomes.
 
-My professional background includes contract work in **LLM evaluation, software-engineering agent evaluation, coding benchmark development, and prompt engineering**. That experience informs how I design reliable automation systems: I test edge cases, validate generated code, evaluate tool use, and build safeguards around consequential actions.
+My professional evaluation experience informs a verification-first approach to engineering reliable systems.
 
 - **Career focus:** AI automation engineering and solutions engineering, with a long-term direction in AI solutions architecture.
 - **Education:** B.S. in Computer Science (AI concentration), Full Sail University — Valedictorian; A.S. in Computer Science, Full Sail University; graduate studies at Rochester Institute of Technology.
 - **Location:** Cleveland, Ohio · Open to remote opportunities.
 
-## 💼 Professional experience
+## 💼 AI Engineering & Applied Experience
 
-### Mercor | AI & Software Engineering Evaluation
+My experience spans professional AI evaluation, software engineering, and the development of intelligent systems, with an emphasis on reliability, integration, and measurable performance.
 
-**AI Agent Evaluator — Software Engineering** · Contract, remote · Aug 2026–Present
-
-- Evaluate coding agents on real-world repositories using multi-turn interactions, executable test environments, and side-by-side comparisons of correctness, code quality, and instruction following.
-- Reproduce bugs, inspect diffs, run automated tests, and investigate edge cases in APIs, databases, and backend services. Identify tool-use errors, regressions, unsupported success claims, and incomplete implementations.
-
-**AI Model Evaluation & Coding Benchmark Author** · Contract · May 2026–Present
-
-- Author repository-level software engineering benchmarks, including task specifications, reference patches, fail-to-pass and pass-to-pass tests, and reproducible evaluation criteria.
-- Review agent execution trajectories and model-generated responses, documenting evidence-based judgments about implementation quality and reliability.
-
-### Labelbox / Alignerr (via Upwork) | AI Prompt Engineer
-
-*Contract · Jan 2026–Present*
-
-- Design and review structured YAML prompts for generative AI model training and evaluation.
-- Apply quality standards for relevance, reliability, and instruction adherence across task types.
-
-### Scale AI (via Upwork) | AI Training Contractor — Frontend
-
-*Contract · May 2025–Present*
-
-- Create and evaluate frontend-development prompts, technical Q&A, and code tasks used for LLM training.
-- Rank model responses for correctness and technical quality across HTML, CSS, JavaScript, and React.
-
-### JAMX Studios | Founder & Lead Developer
-
-*Independent development studio · 2024–Present*
-
-- Design, develop, and deploy React and Next.js applications, combining software engineering with user-centered interface design.
-
-### Open-source contributions
-
-**QuantIQ (Edge-Explorer)** · React/TypeScript Contributor · Oct 2026
-
-- Four merged pull requests improving responsive layouts, chart controls, indicator panes, and AI Analyst forms.
+| Specialization | Experience |
+| :--- | :--- |
+| 🧠 **LLM Evaluation & Training** | Model response evaluation, comparative assessments, prompt engineering, structured training tasks, and quality assurance. |
+| 🤖 **AI Coding-Agent Evaluation** | Evaluating coding agents across real-world repositories, analyzing execution trajectories, identifying failure patterns, and validating generated code. |
+| 🧪 **Benchmark Development** | Repository-level coding benchmarks, reference implementations, fail-to-pass and pass-to-pass testing, and regression validation. |
+| 🔍 **LLM Engineering & Agentic RAG** | Local model inference, hybrid retrieval, document intelligence, tool calling, and evidence-grounded AI responses. |
+| 🏗️ **Software & Systems Engineering** | Backend services, full-stack development, system integration, containerization, observability, and open-source contributions. |
 
 ## 🚀 Flagship project
 

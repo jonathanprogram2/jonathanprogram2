@@ -1,3 +1,8 @@
+
+
+
+<img width="1200" height="180" alt="AI-Network-Banner" src="https://github.com/user-attachments/assets/2a58a305-8eb0-45d9-be62-0a620ca08a3f" />
+
 <p align="center">
   <img src="assets/career-automation/jonathan-automation.gif" alt="Jonathan Mirabal — AI Automation Engineer. Connect APIs and tools, orchestrate AI workflows, and deliver reviewed actions." width="100%">
 </p>
